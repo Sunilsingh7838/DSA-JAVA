@@ -1,0 +1,17 @@
+Arrya occurrence counter
+
+
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+      System.out.println("Hello, World!");
+      String[] arr = {"S","M","XL","L","M","XS","S","M","XL","L"};
+      Map<String,Integer> count = new HashMap<>();
+      for(int i = 0; i < arr.length; i++){
+          count.put(arr[i],count.getOrDefault(arr[i],0) + 1);
+       
+      }
+      System.out.println(count);
+    }
+}
